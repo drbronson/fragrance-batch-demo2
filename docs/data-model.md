@@ -65,8 +65,10 @@ batches   1──N audit_log (via entity_type/batch/entity_id)
 | formula_id | FK → formulas | |
 | material_id | FK → materials | |
 | amount_kg | NUMERIC(10,4) NOT NULL | |
-| percent_of_total | NUMERIC(6,2) GENERATED | Auto: amount_kg / formula.total_batch_weight_kg * 100 |
-| percent_of_oil | NUMERIC(6,2) GENERATED | Auto: amount_kg / (total_weight * oil_load_pct / 100) * 100 |
+
+**Percentages:** Calculated via `formula_ingredients_view` — not stored columns (subqueries in GENERATED ALWAYS are unsupported by PostgreSQL).
+- `percent_of_total` = `amount_kg * 100 / formula.total_batch_weight_kg`
+- `percent_of_oil` = `amount_kg * 100 / (formula.total_batch_weight_kg * formula.fragrance_oil_load_pct / 100)`
 
 ### batches
 | Column | Type | Notes |
@@ -81,7 +83,7 @@ batches   1──N audit_log (via entity_type/batch/entity_id)
 | compound_yield_kg | NUMERIC(10,4) | |
 | maceration_start | DATE | |
 | maceration_end | DATE | |
-| maceration_duration_days | INT GENERATED | Auto: end - start |
+| maceration_duration_days | Calculated in app code | `maceration_end - maceration_start` |
 | fill_line | TEXT | |
 | fill_volume_ml | INT | |
 | bottles_produced | INT | |
