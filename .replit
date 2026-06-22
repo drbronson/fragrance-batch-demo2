@@ -1,5 +1,3 @@
-# .replit — Replit Configuration
-
 # Run command for the Replit Run button
 run = "npm run dev"
 
@@ -9,24 +7,21 @@ language = "nodejs"
 # Entry point for the app
 entrypoint = "src/app/layout.tsx"
 
-# Packager
-packager = "npm"
+[packager]
+language = "nodejs"
 
-# Environment (set actual values in Replit Secrets tab)
+[nix]
+channel = "stable-24_05"
+
 [env]
 NEXT_PUBLIC_SUPABASE_URL = ""
 NEXT_PUBLIC_SUPABASE_ANON_KEY = ""
 SUPABASE_SERVICE_ROLE_KEY = ""
 
-# Optional: DocuSign (Sprint 003)
-# DOCUSIGN_INTEGRATION_KEY = ""
-# DOCUSIGN_USER_ID = ""
-# DOCUSIGN_ACCOUNT_ID = ""
-# DOCUSIGN_PRIVATE_KEY = ""
+[envVars]
+NEXT_PUBLIC_SUPABASE_URL = ""
+NEXT_PUBLIC_SUPABASE_ANON_KEY = ""
+SUPABASE_SERVICE_ROLE_KEY = ""
 
-# Hidden files (don't show in Replit file tree)
+# Hidden files
 hidden = [".git", "node_modules", ".next"]
-
-# Nix channel (for Node.js version)
-[nix]
-channel = "stable-24_05"
