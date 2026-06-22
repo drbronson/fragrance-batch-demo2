@@ -1,0 +1,242 @@
+{
+  "description": "Mock fragrance manufacturing data — real materials, realistic values. For demo purposes only.",
+  "ifraAmendment": "49th Amendment (January 2024)",
+  
+  "rawMaterials": [
+    {
+      "materialId": "RM-001",
+      "inciName": "Linalool",
+      "casNumber": "78-70-6",
+      "type": "synthetic",
+      "supplier": { "name": "Givaudan", "lotNumber": "GIV-2025-00842" },
+      "ifraCategory": 4,
+      "ifraCategoryDescription": "Hydroalcoholic products for shaved skin",
+      "ifraLimitPercent": 4.8,
+      "isAllergen": true,
+      "allergenAnnex": "EU 1223/2009 Annex III — Entry 84",
+      "coaSpecs": {
+        "gcmsPurityMin": 97.0,
+        "densityRange": [0.858, 0.868],
+        "refractiveIndexRange": [1.4600, 1.4640],
+        "odourRequired": "Pass — Floral, fresh, citrus-woody"
+      }
+    },
+    {
+      "materialId": "RM-002",
+      "inciName": "Hedione (Methyl Dihydrojasmonate)",
+      "casNumber": "24851-98-7",
+      "type": "synthetic",
+      "supplier": { "name": "Firmenich", "lotNumber": "FIR-2025-00195" },
+      "ifraCategory": 4,
+      "ifraCategoryDescription": "Hydroalcoholic products for shaved skin",
+      "ifraLimitPercent": 35.0,
+      "isAllergen": false,
+      "coaSpecs": {
+        "gcmsPurityMin": 96.0,
+        "densityRange": [0.996, 1.004],
+        "refractiveIndexRange": [1.4550, 1.4600],
+        "odourRequired": "Pass — Jasmine, fresh, slightly green"
+      }
+    },
+    {
+      "materialId": "RM-003",
+      "inciName": "Iso E Super",
+      "casNumber": "54464-57-2",
+      "type": "synthetic",
+      "supplier": { "name": "IFF", "lotNumber": "IFF-2025-03120" },
+      "ifraCategory": 4,
+      "ifraCategoryDescription": "Hydroalcoholic products for shaved skin",
+      "ifraLimitPercent": 21.4,
+      "isAllergen": false,
+      "coaSpecs": {
+        "gcmsPurityMin": 88.0,
+        "densityRange": [0.960, 0.970],
+        "refractiveIndexRange": [1.4940, 1.4990],
+        "odourRequired": "Pass — Woody, amber, velvety"
+      }
+    },
+    {
+      "materialId": "RM-004",
+      "inciName": "Ethylene Brassylate",
+      "casNumber": "105-95-3",
+      "type": "synthetic",
+      "supplier": { "name": "Takasago", "lotNumber": "TAK-2025-00633" },
+      "ifraCategory": 4,
+      "ifraCategoryDescription": "Hydroalcoholic products for shaved skin",
+      "ifraLimitPercent": 26.0,
+      "isAllergen": false,
+      "coaSpecs": {
+        "gcmsPurityMin": 98.0,
+        "densityRange": [1.040, 1.050],
+        "refractiveIndexRange": [1.4680, 1.4720],
+        "odourRequired": "Pass — Musk, soft, clean, powdery"
+      }
+    },
+    {
+      "materialId": "RM-005",
+      "inciName": "D-Limonene",
+      "casNumber": "5989-27-5",
+      "type": "natural",
+      "supplier": { "name": "Symrise", "lotNumber": "SYM-2025-01901" },
+      "ifraCategory": 4,
+      "ifraCategoryDescription": "Hydroalcoholic products for shaved skin",
+      "ifraLimitPercent": 2.0,
+      "isAllergen": true,
+      "allergenAnnex": "EU 1223/2009 Annex III — Entry 88",
+      "coaSpecs": {
+        "gcmsPurityMin": 95.0,
+        "densityRange": [0.838, 0.848],
+        "refractiveIndexRange": [1.4700, 1.4740],
+        "odourRequired": "Pass — Citrus, orange, fresh peel"
+      }
+    },
+    {
+      "materialId": "RM-006",
+      "inciName": "Galaxolide 50% in IPM",
+      "casNumber": "1222-05-5",
+      "type": "synthetic",
+      "supplier": { "name": "IFF", "lotNumber": "IFF-2025-02874" },
+      "ifraCategory": 4,
+      "ifraCategoryDescription": "Hydroalcoholic products for shaved skin",
+      "ifraLimitPercent": 11.0,
+      "isAllergen": false,
+      "coaSpecs": {
+        "gcmsPurityMin": 48.0,
+        "densityRange": [0.965, 0.975],
+        "refractiveIndexRange": [1.4800, 1.4850],
+        "odourRequired": "Pass — Musk, sweet, floral, clean"
+      }
+    },
+    {
+      "materialId": "RM-007",
+      "inciName": "Jasmine Absolute (Jasminum grandiflorum)",
+      "casNumber": "84776-64-7",
+      "type": "natural",
+      "supplier": { "name": "Mane", "lotNumber": "MAN-2025-00112" },
+      "ifraCategory": 4,
+      "ifraCategoryDescription": "Hydroalcoholic products for shaved skin",
+      "ifraLimitPercent": 0.7,
+      "isAllergen": false,
+      "coaSpecs": {
+        "gcmsPurityMin": null,
+        "densityRange": [0.920, 0.960],
+        "refractiveIndexRange": [1.4800, 1.5100],
+        "odourRequired": "Pass — Rich, floral, indolic, warm"
+      }
+    },
+    {
+      "materialId": "RM-008",
+      "inciName": "Patchouli Oil (Pogostemon cablin)",
+      "casNumber": "8014-09-3",
+      "type": "natural",
+      "supplier": { "name": "Givaudan", "lotNumber": "GIV-2025-00150" },
+      "ifraCategory": 4,
+      "ifraCategoryDescription": "Hydroalcoholic products for shaved skin",
+      "ifraLimitPercent": 2.5,
+      "isAllergen": false,
+      "coaSpecs": {
+        "gcmsPurityMin": null,
+        "densityRange": [0.950, 0.980],
+        "refractiveIndexRange": [1.5050, 1.5120],
+        "odourRequired": "Pass — Earthy, woody, camphoraceous"
+      }
+    }
+  ],
+
+  "formula": {
+    "formulaId": "F-423-EDT-M",
+    "name": "Coastal Cedar — Eau de Toilette — Men's",
+    "description": "Fresh woody EDT for men. Top: bergamot, marine. Heart: jasmine, cedar. Base: musk, amber, patchouli.",
+    "totalBatchWeightKg": 500.0,
+    "carrier": "Ethanol 96% (denatured)",
+    "fragranceOilLoadPercent": 12.0,
+    "ingredients": [
+      { "materialId": "RM-001", "inciName": "Linalool", "amountKg": 12.00, "percentOfFormula": 2.40, "percentOfOil": 20.00 },
+      { "materialId": "RM-002", "inciName": "Hedione", "amountKg": 9.00, "percentOfFormula": 1.80, "percentOfOil": 15.00 },
+      { "materialId": "RM-003", "inciName": "Iso E Super", "amountKg": 10.50, "percentOfFormula": 2.10, "percentOfOil": 17.50 },
+      { "materialId": "RM-004", "inciName": "Ethylene Brassylate", "amountKg": 7.50, "percentOfFormula": 1.50, "percentOfOil": 12.50 },
+      { "materialId": "RM-005", "inciName": "D-Limonene", "amountKg": 1.50, "percentOfFormula": 0.30, "percentOfOil": 2.50 },
+      { "materialId": "RM-006", "inciName": "Galaxolide 50%", "amountKg": 4.50, "percentOfFormula": 0.90, "percentOfOil": 7.50 },
+      { "materialId": "RM-007", "inciName": "Jasmine Absolute", "amountKg": 0.60, "percentOfFormula": 0.12, "percentOfOil": 1.00 },
+      { "materialId": "RM-008", "inciName": "Patchouli Oil", "amountKg": 2.40, "percentOfFormula": 0.48, "percentOfOil": 4.00 }
+    ]
+  },
+
+  "batchRecord": {
+    "batchId": "BATCH-2025-0423",
+    "formulaId": "F-423-EDT-M",
+    "status": "DRAFT",
+    "dateCompounded": "2025-06-18",
+    "compounding": {
+      "vesselId": "V-304",
+      "vesselCapacityKg": 1000,
+      "operator": "C. Rojas",
+      "steps": [
+        { "step": 1, "action": "Weigh", "material": "Linalool", "targetKg": 12.00, "actualKg": 12.02, "tolerancePercent": 0.5, "temperatureC": 21.5, "operator": "C. Rojas", "timestamp": "2025-06-18T08:15:00Z" },
+        { "step": 2, "action": "Weigh", "material": "Hedione", "targetKg": 9.00, "actualKg": 9.01, "tolerancePercent": 0.5, "temperatureC": 21.5, "operator": "C. Rojas", "timestamp": "2025-06-18T08:18:00Z" },
+        { "step": 3, "action": "Weigh", "material": "Iso E Super", "targetKg": 10.50, "actualKg": 10.48, "tolerancePercent": 0.5, "temperatureC": 21.5, "operator": "C. Rojas", "timestamp": "2025-06-18T08:21:00Z" },
+        { "step": 4, "action": "Weigh", "material": "Ethylene Brassylate", "targetKg": 7.50, "actualKg": 7.51, "tolerancePercent": 0.5, "temperatureC": 21.5, "operator": "C. Rojas", "timestamp": "2025-06-18T08:25:00Z" },
+        { "step": 5, "action": "Weigh", "material": "D-Limonene", "targetKg": 1.50, "actualKg": 1.50, "tolerancePercent": 0.5, "temperatureC": 21.5, "operator": "C. Rojas", "timestamp": "2025-06-18T08:27:00Z" },
+        { "step": 6, "action": "Weigh", "material": "Galaxolide 50%", "targetKg": 4.50, "actualKg": 4.49, "tolerancePercent": 0.5, "temperatureC": 21.5, "operator": "C. Rojas", "timestamp": "2025-06-18T08:30:00Z" },
+        { "step": 7, "action": "Weigh", "material": "Jasmine Absolute", "targetKg": 0.60, "actualKg": 0.61, "tolerancePercent": 0.5, "temperatureC": 21.5, "operator": "C. Rojas", "timestamp": "2025-06-18T08:33:00Z" },
+        { "step": 8, "action": "Weigh", "material": "Patchouli Oil", "targetKg": 2.40, "actualKg": 2.40, "tolerancePercent": 0.5, "temperatureC": 21.5, "operator": "C. Rojas", "timestamp": "2025-06-18T08:35:00Z" },
+        { "step": 9, "action": "Mix", "durationMinutes": 45, "rpm": 60, "temperatureC": 22.0, "operator": "C. Rojas", "timestamp": "2025-06-18T08:40:00Z" }
+      ],
+      "yieldKg": 48.02,
+      "yieldPercent": 96.04
+    },
+    "maceration": {
+      "startDate": "2025-06-18",
+      "endDate": "2025-07-02",
+      "durationDays": 14,
+      "temperatureControlled": true,
+      "storageVessel": "MAC-212"
+    },
+    "qcResults": {
+      "odourEvaluation": "Pass",
+      "odourNotes": "Matches gold standard. Fresh, woody, with good jasmine lift. No off-notes.",
+      "densityGcm3": 0.951,
+      "refractiveIndex": 1.4782,
+      "qcOperator": "L. Park",
+      "qcTimestamp": "2025-07-02T10:00:00Z"
+    },
+    "filling": {
+      "line": "F-4",
+      "fillVolumeMl": 100,
+      "bottlesProduced": 4800,
+      "firstLotCode": "CC-EDT-M-0423-A001",
+      "lastLotCode": "CC-EDT-M-0423-A4800",
+      "palletIds": ["PAL-0423-01", "PAL-0423-02", "PAL-0423-03", "PAL-0423-04"],
+      "fillDate": "2025-07-08"
+    }
+  },
+
+  "ifraCompliance": {
+    "batchId": "BATCH-2025-0423",
+    "formulaId": "F-423-EDT-M",
+    "ifraAmendment": "49th",
+    "violations": [],
+    "compliant": true,
+    "materialsChecked": 8,
+    "checks": [
+      { "material": "Linalool", "ifraCategory": 4, "ifraLimitPercent": 4.8, "actualPercent": 2.40, "result": "PASS" },
+      { "material": "Hedione", "ifraCategory": 4, "ifraLimitPercent": 35.0, "actualPercent": 1.80, "result": "PASS" },
+      { "material": "Iso E Super", "ifraCategory": 4, "ifraLimitPercent": 21.4, "actualPercent": 2.10, "result": "PASS" },
+      { "material": "Ethylene Brassylate", "ifraCategory": 4, "ifraLimitPercent": 26.0, "actualPercent": 1.50, "result": "PASS" },
+      { "material": "D-Limonene", "ifraCategory": 4, "ifraLimitPercent": 2.0, "actualPercent": 0.30, "result": "PASS" },
+      { "material": "Galaxolide 50%", "ifraCategory": 4, "ifraLimitPercent": 11.0, "actualPercent": 0.90, "result": "PASS" },
+      { "material": "Jasmine Absolute", "ifraCategory": 4, "ifraLimitPercent": 0.7, "actualPercent": 0.12, "result": "PASS" },
+      { "material": "Patchouli Oil", "ifraCategory": 4, "ifraLimitPercent": 2.5, "actualPercent": 0.48, "result": "PASS" }
+    ]
+  },
+
+  "auditTrail": [
+    { "timestamp": "2025-06-18T08:40:00Z", "user": "C. Rojas", "action": "BATCH_CREATED", "detail": "Compounding completed. 8 materials weighed and mixed in V-304." },
+    { "timestamp": "2025-07-02T10:15:00Z", "user": "L. Park", "action": "QC_COMPLETED", "detail": "All QC tests passed. Density 0.951, RI 1.4782, odour matches standard." },
+    { "timestamp": "2025-07-02T10:15:00Z", "user": "SYSTEM", "action": "IFRA_VALIDATION", "detail": "IFRA 49th Amendment compliance check: 8/8 materials PASS. 0 violations." },
+    { "timestamp": "2025-07-08T14:00:00Z", "user": "SYSTEM", "action": "FILLING_COMPLETED", "detail": "4800 bottles on Line F-4. Lot codes CC-EDT-M-0423-A001 through A4800." },
+    { "timestamp": null, "user": null, "action": "QA_REVIEW_PENDING", "detail": "Awaiting QA Reviewer e-signature." },
+    { "timestamp": null, "user": null, "action": "PROD_SUPERVISOR_PENDING", "detail": "Awaiting Production Supervisor e-signature." },
+    { "timestamp": null, "user": null, "action": "RELEASE_PENDING", "detail": "Awaiting Release Manager final e-signature." }
+  ]
+}
